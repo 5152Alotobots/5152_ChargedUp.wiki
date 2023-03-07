@@ -32,6 +32,11 @@ In this example, ```Arm``` is the root folder of the subsystem. Contained inside
 Files contained in subsystems follow these naming rules
 
 **_WORK IN PROGRESS_**
+# Prefixes
+1. Subsystem files should be prfixed with SubSys_ **Notice the capital S in Sys**
+2. Command flies should be prfixed with Cmd_ 
+3. Command Group files should be prefixed with CmdGrp_ 
+4. Constants file should be prefixed with 
 
 
 ##  ```.java``` files
