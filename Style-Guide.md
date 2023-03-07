@@ -54,3 +54,6 @@ For example, if we had a subsystem named SubSys_Arm.java we would base our metho
 **2. Avoid nesting and unstyled code**
 Code should not be nested more than three layers deep as it becomes extremely confusing for other developers to understand. A good general rule of thumb is to create a function for what would otherwise be nested code if you need that level of function. The code should also be styled generally. Deepsource should automatically fix your styling but please be sure to try to keep the code as neat as possible. 
 
+
+**3. Avoid useing abriviations**
+Code should be able to be read by anyone who comes across it not just the developer. If you are finding that you are useing many confusing abriviations you may want to consider useing the full word insted. This change can also help you in if you have to come back to a peice of code you have not seen in a while. 
