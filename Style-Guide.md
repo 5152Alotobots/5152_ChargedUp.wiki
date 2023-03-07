@@ -1,10 +1,10 @@
-### Introduction
+# Introduction
 This is a style guide that all files in this repository should follow
 
 
 ***
 
-# Subsystems
+## Subsystems
 All Subsystems should follow the following rules.
 
 **1. All Subsystems should contain a ```README.md```**
@@ -27,7 +27,7 @@ Arm
 ```
 In this example, ```Arm``` is the root folder of the subsystem. Contained inside this there is a constants file and a subsystem file that follows our file name guide. There is also a directory named ```Cmd``` this folder holds our commands that use this given subsystem. Most likely a default command or an autonomous command.
 
-# File names
+## File names
 
 * A file containing constants for a subsystem should be named ```Const_[RootFolderName]```
 * A file containing the main subsystem class should be named ```SubSys_[RootFolderName]```
