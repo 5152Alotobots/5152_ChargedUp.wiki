@@ -4,7 +4,37 @@ This is a style guide that all files in this repository should follow
 
 ***
 
-### General Rules
+## Subsystems
+All Subsystems should follow the following rules.
+
+**1. All Subsystems should contain a ```README.md```**
+
+All subsystems should contain a ```README.md``` with a brief description and a link to its respective wiki page.
+
+
+
+**2. Folder structure**
+
+Follow this folder structure
+```
+Arm
+├── Cmd
+│   ├── Cmd_ArmDefault.java
+│   ├── Cmd_ArmExtensionPID.java
+│   └── Cmd_ArmShoulderPID.java
+├── Const_Arm.java
+└── SubSys_Arm.java
+```
+In this example, ```Arm``` is the root folder of the subsystem. Contained inside this there is a constants file and a subsystem file that follows our file name guide. There is also a directory named ```Cmd``` this folder holds our commands that use this given subsystem. Most likely a default command or an autonomous command.
+
+**3. File names**
+
+Files contained in subsystems follow these naming rules
+
+**_WORK IN PROGRESS_**
+
+
+##  ```.java``` files
 
 **1. Use generalized method names.**
 Global method names for something that does something physical on the robot:
@@ -21,3 +51,4 @@ For example, if we had a subsystem named SubSys_Arm.java we would base our metho
 
 **2. Avoid nesting and unstyled code**
 Code should not be nested more than three layers deep as it becomes extremely confusing for other developers to understand. A good general rule of thumb is to create a function for what would otherwise be nested code if you need that level of function. The code should also be styled generally. Deepsource should automatically fix your styling but please be sure to try to keep the code as neat as possible. 
+
