@@ -1,4 +1,4 @@
-## # Arm Subsystem (SubSys_Arm)
+### Arm Subsystem (SubSys_Arm)
 Used for controlling the robots Arm as well as the calculations to stop the robot from moving outside of bounds
 
 ## Methods
