@@ -1,5 +1,5 @@
 Welcome to the 5152_ChargedUp wiki!
 
-Here is a general style guide to follow
+Navigate our documentation using the sidebar on the right.
 
 
