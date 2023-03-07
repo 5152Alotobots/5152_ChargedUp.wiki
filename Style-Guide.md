@@ -4,7 +4,7 @@ This is a style guide that all files in this repository should follow
 
 ***
 
-## Subsystems
+# Subsystems
 All Subsystems should follow the following rules.
 
 **1. All Subsystems should contain a ```README.md```**
@@ -27,12 +27,11 @@ Arm
 ```
 In this example, ```Arm``` is the root folder of the subsystem. Contained inside this there is a constants file and a subsystem file that follows our file name guide. There is also a directory named ```Cmd``` this folder holds our commands that use this given subsystem. Most likely a default command or an autonomous command.
 
-**3. File names**
-
-Files contained in subsystems follow these naming rules
+##File names
 
 **_WORK IN PROGRESS_**
-# Prefixes
+
+### Prefixes
 1. Subsystem files should be prfixed with SubSys_ **Notice the capital S in Sys**
 2. Command flies should be prfixed with Cmd_ 
 3. Command Group files should be prefixed with CmdGrp_ 
