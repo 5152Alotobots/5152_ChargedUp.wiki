@@ -1,4 +1,4 @@
-# Arm Subsystem (SubSys_Arm)
+## # Arm Subsystem (SubSys_Arm)
 Used for controlling the robots Arm as well as the calculations to stop the robot from moving outside of bounds
 
 ## Methods
@@ -113,3 +113,13 @@ SubSys_Arm.ExtendArm_InBounds(0, 1.0); //Extend the arm at 100% speed, staying i
 ```
 
 ***
+
+## Dependencies
+
+* None
+
+## Refrences
+
+* [Cmd_ArmDefault](https://github.com/5152Alotobots/5152_ChargedUp/wiki/Cmd_ArmDefault) 
+* [Cmd_ArmExtensionPID](https://github.com/5152Alotobots/5152_ChargedUp/wiki/Cmd_ArmExtensionPID)
+* [Cmd_ArmShoulderPID](https://github.com/5152Alotobots/5152_ChargedUp/wiki/Cmd_ArmShoulderPID)
