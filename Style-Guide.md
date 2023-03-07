@@ -54,8 +54,41 @@ For example, if we had a subsystem named SubSys_Arm.java we would base our metho
 Code should not be nested more than three layers deep as it becomes extremely confusing for other developers to understand. A good general rule of thumb is to create a function for what would otherwise be nested code if you need that level of function. The code should also be styled generally. Deepsource should automatically fix your styling but please be sure to try to keep the code as neat as possible. 
 
 
-**2. Avoid useing abriviations**
-Code should be able to be read by anyone who comes across it not just the developer. If you are finding that you are useing many confusing abriviations you may want to consider useing the full word insted. This change can also help you in if you have to come back to a peice of code you have not seen in a while. 
+**2. Avoid using abbreviations**
+Code should be able to be read by anyone who comes across it not just the developer. If you are finding that you are using many confusing abbreviations you may want to consider using the full word instead. This change can also help you if you have to come back to a piece of code you have not seen in a while. 
+
+**3. Use JavaDocs**
+
+All recent java versions include Javadoc or Jdoc which allows for an easier understanding of methods and code. Here is an example of the do's and don't's of using Jdoc while in this repository.
+
+Bad:
+
+```
+/**
+* Sets the tooltip text.
+*
+* @param text  the text of the tooltip
+*/
+public void setToolTipText(String text) {
+```
+The description above says nothing beyond what you know from reading the method name. The words "set", "tool", "tip", and "text" are simply repeated in a sentence.
+
+
+Good:
+
+```
+/**
+* Registers the text to display in a tooltip.   The text 
+* displays when the cursor lingers over the component.
+*
+* @param text the string to display.  If the text is null, 
+*              the tooltip is turned off for this component.
+*/
+public void setToolTipText(String text) {
+```
+This description more completely defines what a tool tip is, in the larger context of registering and being displayed in response to the cursor.
+
+<img src="https://user-images.githubusercontent.com/81441231/223501092-5d746077-ea60-4095-bdb5-7f834e66997e.png" width="300px" height="auto"add>
 
 ## Variable names
 
