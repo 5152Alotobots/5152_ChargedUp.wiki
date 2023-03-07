@@ -36,7 +36,7 @@ In this example, ```Arm``` is the root folder of the subsystem. Contained inside
 
 An example of this naming convention can be seen in the folder structure example above.
 
-##  Method Names
+## Method Names
 
 Global method names for something that does something physical on the robot:
 ```
@@ -56,3 +56,10 @@ Code should not be nested more than three layers deep as it becomes extremely co
 
 **2. Avoid useing abriviations**
 Code should be able to be read by anyone who comes across it not just the developer. If you are finding that you are useing many confusing abriviations you may want to consider useing the full word insted. This change can also help you in if you have to come back to a peice of code you have not seen in a while. 
+
+## Variable names
+
+### Normal Variables
+**1. 
+
+### Constant Variables
