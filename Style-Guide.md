@@ -88,7 +88,7 @@ public void setToolTipText(String text) {
 ```
 This description more completely defines what a tool tip is, in the larger context of registering and being displayed in response to the cursor.
 
-<img src="https://user-images.githubusercontent.com/81441231/223501092-5d746077-ea60-4095-bdb5-7f834e66997e.png" width="300px" height="auto"add>
+<img src="https://user-images.githubusercontent.com/81441231/223501092-5d746077-ea60-4095-bdb5-7f834e66997e.png" width="300px" height="auto">
 
 ## Variable names
 
