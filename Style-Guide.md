@@ -29,14 +29,12 @@ In this example, ```Arm``` is the root folder of the subsystem. Contained inside
 
 # File names
 
-**_WORK IN PROGRESS_**
+* A file containing constants for a subsystem should be named ```Const_[RootFolderName]```
+* A file containing the main subsystem class should be named ```SubSys_[RootFolderName]```
+* A file containing a command that references/uses a subsystem should be named ```Cmd_[RootFolderName][FunctionDescription]```
+* A file containing a group of commands or otherwise called a ```CommandGroup``` should be named ```CmdGrp_[RootFolderName][FunctionDescription]```
 
-### Prefixes
-1. Subsystem files should be prfixed with SubSys_ **Notice the capital S in Sys**
-2. Command flies should be prfixed with Cmd_ 
-3. Command Group files should be prefixed with CmdGrp_ 
-4. Constants file should be prefixed with 
-
+An example of this naming convention can be seen in the folder structure example above.
 
 ##  ```.java``` files
 
