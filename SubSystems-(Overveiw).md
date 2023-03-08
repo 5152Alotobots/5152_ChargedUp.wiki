@@ -39,9 +39,9 @@ public class <YOUR SUBSYSTEM NAME> extends SubsystemBase {
 }
 ```
 
-##Parts of the Subsystem
+## Parts of the Subsystem
 
-###1. Package && Imports 
+### 1. Package && Imports 
 
 **Package**
 At the beginning of every java file, there is a package that will be the directory of the file to learn more about packages, [Click Here](https://www.w3schools.com/java/java_packages.asp) 
@@ -49,7 +49,7 @@ At the beginning of every java file, there is a package that will be the directo
 **Imports** 
 Any external libraries you need will need to be imported in order for you to use them. In the subsystem we just created, you can see we have one import ``import edu.wpi.first.wpilibj2.command.SubsystemBase;``
 
-Heres an example of some imports in the mecanum drive Subsystem 
+Here's an example of some imports in the mecanum drive Subsystem 
 
 ```
 import com.ctre.phoenix.motorcontrol.can.WPI_VictorSPX;
@@ -62,20 +62,32 @@ import edu.wpi.first.wpilibj2.command.SubsystemBase;
 import frc.robot.Library.Gyroscopes.Pigeon2.SubSys_PigeonGyro;
 ```
 
-###2. Subsystem class
+### 2. Subsystem class
 
 ```
 public class <YOUR SUBSYSTEM NAME> extends Subsystem Base {}
 ```
-All of the code for the subsystem will go in the subsystem class. You can learn more about classes [Here](https://www.w3schools.com/java/java_classes.asp) and maybe even [Java Inheritance ](https://www.w3schools.com/java/java_inheritance.asp) could be helpfull
+All the code for the subsystem will go in the subsystem class. You can learn more about classes [Here](https://www.w3schools.com/java/java_classes.asp) and maybe even [Java Inheritance ](https://www.w3schools.com/java/java_inheritance.asp) could be helpful
 
-###3. The constructor 
+### 3. The constructor 
 
 ```
   /** Creates a new <YOUR SUBSYSTEM NAME>. */
   public <YOUR SUBSYSTEM NAME>() {
   }
 ```
-In the constructor you will set up motors and other initilaztion "Things" this is also where you will pass in parameters for the class I recomend you [Click Here](https://www.w3schools.com/java/java_constructors.asp) for more info 
+In the constructor you will set up motors and other initiation "Things" this is also where you will pass in parameters for the class. Strongly I recommend you [Click Here](https://www.w3schools.com/java/java_constructors.asp) for more info. 
+
+### 4. Periodic function
+
+``` 
+  @Override
+  public void periodic() {
+    // This method will be called once per scheduler run
+  }
+}
+```
+The periodic function will run every 200ms. If you need to update the value of a sensor constantly, use this function.
+
 
 
