@@ -93,6 +93,17 @@ This description more completely defines what a tool tip is, in the larger conte
 ## Variable names
 
 ### Normal Variables
-**1. 
+**1. Make it discriptive**
 
+Ask yourself does the varible name acurrtly reflect what it does or is? Is it confuseing? Will I be able to understand what this does in the future?
+
+**2. Does it work well in conditional logic?**
+
+If Conditional logic is writin correctly, then it should read like english. Read your conditons out loud ``"IF HandTime > 5 && MoveTime > 5, then..."`` If a varible name is confusing when you read it then consider changing it. For instance change ``HandTime`` to ``TimeHandIsOpen``
+
+**3. Are you useing the right units?**
+
+If your getting confused about the units that a varible is in consider apending it to the name like ``TimeHandIsOpen_MilliSec`` **This does not mean you need to add the type (like double or int) to the end**
+
+Make sure that your  
 ### Constant Variables
