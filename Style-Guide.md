@@ -93,6 +93,7 @@ This description more completely defines what a tool tip is, in the larger conte
 ## Variable names
 
 ### Normal Variables
+
 **1. Make it discriptive**
 
 Ask yourself does the varible name acurrtly reflect what it does or is? Is it confuseing? Will I be able to understand what this does in the future?
@@ -105,5 +106,12 @@ If Conditional logic is writin correctly, then it should read like english. Read
 
 If your getting confused about the units that a varible is in consider apending it to the name like ``TimeHandIsOpen_MilliSec`` **This does not mean you need to add the type (like double or int) to the end**
 
-Make sure that your  
 ### Constant Variables
+
+**1. Where does this Constant belong?**
+
+If the constant belongs to more than just one subsystem then it belongs in the ``Constants.java`` file. CanIDs also belong in there so they are all in one place, and so two things are not assined to a single CanID on accident. else the constant belongs in the ``Const_[SubsysName]`` file
+
+**2. Structure of Constant varibles**
+
+
