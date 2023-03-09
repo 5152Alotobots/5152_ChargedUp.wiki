@@ -1,14 +1,14 @@
 # Introduction
 
-This is a guide for subsytems and how they work! 
+This is a guide for subsystems and how they work! 
 
-## Createing a new Subsystem 
+## Creating a new Subsystem 
 
 Wpilib has a basic tool for creating new subsystems. All you need to do is...
 
-1. Create the root folder of the subsystem (For nameing conventions of please visit the style guide)
+1. Create the root folder of the subsystem (For naming conventions please visit the style guide)
 
-2. Right click on the root folder (two fingers on a cromebook or linux based machine)
+2. Right-click on the root folder (two fingers on a Chromebook or Linux-based machine)
 
 3. Select Create new class/command
 ![image](https://user-images.githubusercontent.com/93385295/223764456-4a8640af-4851-42d8-83e5-9c3c9877355a.png)
@@ -17,7 +17,7 @@ Wpilib has a basic tool for creating new subsystems. All you need to do is...
 
 5. Enter Name (Check style guide) 
 
-**Heres what you will get**
+**Here is what you will get**
 
 ```
 // Copyright (c) FIRST and other WPILib contributors.
