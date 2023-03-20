@@ -86,7 +86,7 @@ Good:
 */
 public void setToolTipText(String text) {
 ```
-This description more completely defines what a tool tip is, in the larger context of registering and being displayed in response to the cursor.
+This description more completely defines what a tooltip is, in the larger context of registering and being displayed in response to the cursor.
 
 <img src="https://user-images.githubusercontent.com/81441231/223501092-5d746077-ea60-4095-bdb5-7f834e66997e.png" width="300px" height="auto">
 
@@ -94,25 +94,25 @@ This description more completely defines what a tool tip is, in the larger conte
 
 ### Normal Variables
 
-**1. Make it discriptive**
+**1. Make it descriptive**
 
-Ask yourself does the varible name acurrtly reflect what it does or is? Is it confuseing? Will I be able to understand what this does in the future?
+Ask yourself does the variable name accurately reflect what it does or is? Is it confusing? Will I be able to understand what this does in the future?
 
 **2. Does it work well in conditional logic?**
 
-If Conditional logic is writin correctly, then it should read like english. Read your conditons out loud ``"IF HandTime > 5 && MoveTime > 5, then..."`` If a varible name is confusing when you read it then consider changing it. For instance change ``HandTime`` to ``TimeHandIsOpen``
+If Conditional logic is written correctly, then it should read like English. Read your conditions out loud ``"IF HandTime > 5 && MoveTime > 5, then..."`` If a variable name is confusing when you read it then consider changing it. For instance change ``HandTime`` to ``TimeHandIsOpen``
 
-**3. Are you useing the right units?**
+**3. Are you using the right units?**
 
-If your getting confused about the units that a varible is in consider apending it to the name like ``TimeHandIsOpen_MilliSec`` **This does not mean you need to add the type (like double or int) to the end**
+If you're getting confused about the units that a variable is in consider adding it to the name like ``TimeHandIsOpen_MilliSec`` **This does not mean you need to add the type (like double or int) to the end**
 
 ### Constant Variables
 
 **1. Where does this Constant belong?**
 
-If the constant belongs to more than just one subsystem then it belongs in the ``Constants.java`` file. CanIDs also belong in there so they are all in one place, and so two things are not assined to a single CanID on accident. else the constant belongs in the ``Const_[SubsysName]`` file
+If the constant belongs to more than just one subsystem then it belongs in the ``Constants.java`` file. CanIDs also belong in there so they are all in one place, and so two things are not assigned to a single CanID on accident. else the constant belongs in the ``Const_[SubsysName]`` file
 
-**2. Structure of Constant varibles**
+**2. Structure of Constant variables**
 
 Here is an example of a constant file
 
